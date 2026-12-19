@@ -1,0 +1,18 @@
+ICOTECH POS - TEST CHECKLIST
+Open index.html (or your hosted link) and tick each item.
+
+1. Register the first MANAGER (Sign up > Manager). Set a store passcode.
+2. Log out. Try Sign up > Manager again: it must be refused.
+3. Sign up as TELLER with a wrong passcode (refused), then the correct one (works).
+4. Teller: add items, change qty, discount, pay by Cash/Card/Mobile Money, check change and receipt.
+5. Teller: Hold a sale, resume it, then delete a held sale.
+6. Teller: My sales today > Receipt, then Void (reason + manager passcode). Stock must return.
+7. Teller: Connect printer and Print buttons respond (printing needs APK/HTTPS support).
+8. Log in as manager. Dashboard: change Today / 7 days / 30 days, check charts and KPIs.
+9. Stock: add, edit, +Stock, Damaged, Delete (type DELETE).
+10. Reports: Income statement, End-of-day receipt, Sold products, Stock left.
+11. Records: Sales, Voids, Damaged goods tabs show the entries.
+12. Staff: change passcode, register a second manager, remove a user.
+13. Theme: tap the half-circle button (auto/light/dark) and check your phone's dark mode.
+
+UPLOAD: put all files in this folder on Netlify Drop / GitHub Pages, then paste the https link into PWABuilder.com.
